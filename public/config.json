@@ -1,0 +1,46 @@
+{
+  "1": {
+    "title": "新春好运刮刮乐",
+    "amount": "￥20",
+    "rows": 5,
+    "cols": 5,
+    "isWinning": true,
+    "prize": {
+      "name": "三甜屿小蛋糕",
+      "icon": "🎁",
+      "positions": [9]
+    },
+    "cover": {
+      "text": "刮开看看好运",
+      "color": "#9CA3AF"
+    },
+    "theme": {
+      "bgColor": "#FFF7ED",
+      "cardColor": "#FFFFFF",
+      "accentColor": "#EA580C"
+    },
+    "scratchThreshold": 0.58
+  },
+  "2": {
+    "title": "周末幸运刮刮乐",
+    "amount": "￥10",
+    "rows": 3,
+    "cols": 4,
+    "isWinning": false,
+    "prize": {
+      "name": "谢谢参与",
+      "icon": "⭐",
+      "positions": []
+    },
+    "cover": {
+      "text": "继续加油",
+      "color": "#6B7280"
+    },
+    "theme": {
+      "bgColor": "#ECFEFF",
+      "cardColor": "#FFFFFF",
+      "accentColor": "#0F766E"
+    },
+    "scratchThreshold": 0.6
+  }
+}

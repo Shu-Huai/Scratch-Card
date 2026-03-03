@@ -1,0 +1,44 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+    <!-- 定义渐变，增加质感 -->
+    <defs>
+        <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#9b59b6;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#8e44ad;stop-opacity:1" />
+        </linearGradient>
+        <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#f1c40f;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#f39c12;stop-opacity:1" />
+        </linearGradient>
+    </defs>
+
+    <!-- 1. 卡片背景：圆角矩形 -->
+    <rect x="64" y="64" width="384" height="384" rx="60" ry="60" fill="url(#cardBg)" stroke="#7d3c98" stroke-width="10"/>
+
+    <!-- 2. 幸运符号：中间的金币/星星组合 -->
+    <g transform="translate(256, 256)">
+        <!-- 金币外圈 -->
+        <circle cx="0" cy="0" r="110" fill="url(#goldGrad)" stroke="#d35400" stroke-width="8"/>
+        <!-- 金币内圈装饰 -->
+        <circle cx="0" cy="0" r="80" fill="none" stroke="#f1c40f" stroke-width="4" stroke-dasharray="20 10"/>
+        <!-- 中间的钱币符号 ($) -->
+        <text x="0" y="45" font-family="Arial, sans-serif" font-size="140" font-weight="bold" fill="#d35400" text-anchor="middle">$</text>
+    </g>
+
+    <!-- 3. 刮开的痕迹：银色不规则形状，模拟刮层被刮掉的效果 -->
+    <g fill="#bdc3c7" opacity="0.9">
+        <!-- 左上刮痕 -->
+        <path d="M120 120 Q160 100 180 140 Q200 180 160 200 Q120 220 100 180 Q80 140 120 120 Z" transform="rotate(-10 150 150)"/>
+        <!-- 中间刮痕 -->
+        <path d="M200 200 Q256 180 312 200 Q340 240 312 280 Q256 300 200 280 Q172 240 200 200 Z" transform="rotate(15 256 256)"/>
+        <!-- 右下刮痕 -->
+        <path d="M320 320 Q360 300 380 340 Q400 380 360 400 Q320 420 300 380 Q280 340 320 320 Z" transform="rotate(-5 350 350)"/>
+
+        <!-- 一些细小的刮屑，增加真实感 -->
+        <circle cx="150" cy="350" r="15"/>
+        <circle cx="380" cy="150" r="12"/>
+        <circle cx="100" cy="250" r="10"/>
+    </g>
+
+    <!-- 4. 高光：增加立体感 -->
+    <path d="M100 100 Q256 100 300 150" stroke="rgba(255,255,255,0.2)" stroke-width="20" fill="none" stroke-linecap="round"/>
+</svg>
